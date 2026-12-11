@@ -1,4 +1,4 @@
-mlflow==3.10.1
+mlflow==3.18.0
 catboost==1.2.8
 colorama==0.4.6
 ipywidgets==8.1.8
